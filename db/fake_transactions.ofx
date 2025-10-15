@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OFX>
+  <SIGNONMSGSRSV1>
+    <SONRS>
+      <STATUS>
+        <CODE>0</CODE>
+        <SEVERITY>INFO</SEVERITY>
+      </STATUS>
+      <DTSERVER>20251014</DTSERVER>
+      <LANGUAGE>POR</LANGUAGE>
+      <FI>
+        <ORG>Banco Exemplo</ORG>
+        <FID>0000</FID>
+      </FI>
+    </SONRS>
+  </SIGNONMSGSRSV1>
+
+  <BANKMSGSRSV1>
+    <STMTTRNRS>
+      <TRNUID>1001</TRNUID>
+      <STATUS>
+        <CODE>0</CODE>
+        <SEVERITY>INFO</SEVERITY>
+      </STATUS>
+      <STMTRS>
+        <CURDEF>BRL</CURDEF>
+        <BANKACCTFROM>
+          <BANKID>12345678</BANKID>
+          <ACCTID>000123456789</ACCTID>
+          <ACCTTYPE>CHECKING</ACCTTYPE>
+        </BANKACCTFROM>
+        <BANKTRANLIST>
+          <DTSTART>20250901</DTSTART>
+          <DTEND>20251013</DTEND>
+
+          <STMTTRN>
+            <TRNTYPE>DEBIT</TRNTYPE>
+            <DTPOSTED>20250903</DTPOSTED>
+            <TRNAMT>-120.50</TRNAMT>
+            <FITID>20250903-001</FITID>
+            <NAME>SUPERMERCADO EXEMPLO</NAME>
+            <MEMO>Compra - Alimentos</MEMO>
+          </STMTTRN>
+
+          <STMTTRN>
+            <TRNTYPE>CREDIT</TRNTYPE>
+            <DTPOSTED>20250905</DTPOSTED>
+            <TRNAMT>2500.00</TRNAMT>
+            <FITID>20250905-001</FITID>
+            <NAME>SALARIO EMPREGADOR</NAME>
+            <MEMO>Pagamento mensal</MEMO>
+          </STMTTRN>
+
+          <STMTTRN>
+            <TRNTYPE>DEBIT</TRNTYPE>
+            <DTPOSTED>20250910</DTPOSTED>
+            <TRNAMT>-75.90</TRNAMT>
+            <FITID>20250910-001</FITID>
+            <NAME>POSTO DE GASOLINA</NAME>
+            <MEMO>Abastecimento</MEMO>
+          </STMTTRN>
+
+          <STMTTRN>
+            <TRNTYPE>DEBIT</TRNTYPE>
+            <DTPOSTED>20250915</DTPOSTED>
+            <TRNAMT>-45.00</TRNAMT>
+            <FITID>20250915-001</FITID>
+            <NAME>NETFLIX.COM</NAME>
+            <MEMO>Assinatura</MEMO>
+          </STMTTRN>
+
+          <STMTTRN>
+            <TRNTYPE>DEBIT</TRNTYPE>
+            <DTPOSTED>20250920</DTPOSTED>
+            <TRNAMT>-300.00</TRNAMT>
+            <FITID>20250920-001</FITID>
+            <NAME>LOJA DE ELETRONICOS</NAME>
+            <MEMO>Teclado mecânico</MEMO>
+          </STMTTRN>
+
+          <STMTTRN>
+            <TRNTYPE>CREDIT</TRNTYPE>
+            <DTPOSTED>20250925</DTPOSTED>
+            <TRNAMT>150.00</TRNAMT>
+            <FITID>20250925-001</FITID>
+            <NAME>TRANSFERENCIA RECEBIDA</NAME>
+            <MEMO>Amigo Carlos</MEMO>
+          </STMTTRN>
+
+          <STMTTRN>
+            <TRNTYPE>DEBIT</TRNTYPE>
+            <DTPOSTED>20251001</DTPOSTED>
+            <TRNAMT>-60.00</TRNAMT>
+            <FITID>20251001-001</FITID>
+            <NAME>RESTAURANTE ABC</NAME>
+            <MEMO>Almoço</MEMO>
+          </STMTTRN>
+
+          <STMTTRN>
+            <TRNTYPE>DEBIT</TRNTYPE>
+            <DTPOSTED>20251005</DTPOSTED>
+            <TRNAMT>-95.25</TRNAMT>
+            <FITID>20251005-001</FITID>
+            <NAME>FARMACIA EXEMPLO</NAME>
+            <MEMO>Medicamentos</MEMO>
+          </STMTTRN>
+
+          <STMTTRN>
+            <TRNTYPE>DEBIT</TRNTYPE>
+            <DTPOSTED>20251010</DTPOSTED>
+            <TRNAMT>-200.00</TRNAMT>
+            <FITID>20251010-001</FITID>
+            <NAME>COMPRA ONLINE</NAME>
+            <MEMO>Roupas</MEMO>
+          </STMTTRN>
+
+          <STMTTRN>
+            <TRNTYPE>CREDIT</TRNTYPE>
+            <DTPOSTED>20251013</DTPOSTED>
+            <TRNAMT>500.00</TRNAMT>
+            <FITID>20251013-001</FITID>
+            <NAME>PIX RECEBIDO</NAME>
+            <MEMO>Venda item usado</MEMO>
+          </STMTTRN>
+
+        </BANKTRANLIST>
+
+        <LEDGERBAL>
+          <BALAMT>1943.35</BALAMT>
+          <DTASOF>20251013</DTASOF>
+        </LEDGERBAL>
+      </STMTRS>
+    </STMTTRNRS>
+  </BANKMSGSRSV1>
+</OFX>
